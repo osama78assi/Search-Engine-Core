@@ -1,0 +1,13 @@
+# Packages needed to run usage.py (the explanation of how the project is used).
+# Install them with:   pip install -r requirements.txt
+# NOTE: Python 3.12 or newer is required (the code uses `typing.override` and nested f-string quotes)
+
+# The library itself (information_retrieval/requirements.txt)
+nltk
+
+# Loading the BeIR/scifact corpus
+datasets
+
+# Tables and the comparison between the models
+pandas
+numpy

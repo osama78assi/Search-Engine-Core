@@ -1,0 +1,3 @@
+# Packages the information_retrieval library itself needs to work
+# (Porter stemmer + WordNet for the query expansion)
+nltk

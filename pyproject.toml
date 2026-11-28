@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "information_retrieval"
+version = "0.1.0"
+description = "Boolean, Extended Boolean and Vector Space retrieval models"
+requires-python = ">=3.12"
+dynamic = ["dependencies"]
+
+[tool.setuptools.dynamic]
+dependencies = { file = ["information_retrieval/requirements.txt"] }
+
+[tool.setuptools.packages.find]
+include = ["information_retrieval*"]
